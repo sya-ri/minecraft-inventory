@@ -60,6 +60,7 @@ For browser integration checks, start `npm run dev -- --port 3100` in a separate
 ## Acknowledgments
 
 Special thanks to:
+
 - [v0.dev](https://v0.dev/) - For providing the initial UI design and components
 - [Cursor](https://cursor.sh/) - For the excellent development environment and AI assistance
 - [@YOHEMAL](https://github.com/YOHEMAL) - For creating and providing the Minecraft inventory GUI images
