@@ -474,9 +474,9 @@ export default function InventoryEditor() {
                 </h2>
                 <div className="overflow-y-auto flex-1">
                     <div className="grid grid-cols-3 gap-2">
-                        {recentItems.map((item, index) => (
+                        {recentItems.map((item) => (
                             <button
-                                key={`${itemKey(item)}-${index}`}
+                                key={itemKey(item)}
                                 type="button"
                                 className="relative flex aspect-square items-center justify-center bg-gray-800 rounded-lg p-0.5 sm:p-1 hover:bg-gray-700 transition-colors"
                                 draggable
